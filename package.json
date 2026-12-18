@@ -1,6 +1,6 @@
 {
   "name": "zava-operator-console",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Zava Operator Console: the plant operators' view of their line controllers (PSM demonstration code).",
   "main": "src/server.js",
@@ -9,6 +9,7 @@
   },
   "license": "UNLICENSED",
   "dependencies": {
+    "dotenv": "16.4.5",
     "express": "4.17.1",
     "minimist": "1.2.5",
     "ws": "7.4.5"

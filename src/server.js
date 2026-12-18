@@ -1,5 +1,7 @@
 'use strict';
 
+require('dotenv').config();
+
 // Zava Operator Console: shows plant operators their line controllers and
 // pushes live values over a WebSocket. PSM demonstration code.
 const http = require('http');
@@ -13,7 +15,7 @@ const sockets = new WebSocket.Server({ server, path: '/live' });
 
 app.get('/health', (req, res) => res.json({ status: 'ok' }));
 
-app.get('/version', (req, res) => res.json({ version: '1.0.0' }));
+app.get('/version', (req, res) => res.json({ version: '1.1.0' }));
 
 app.get('/lines', (req, res) => {
   res.json([
